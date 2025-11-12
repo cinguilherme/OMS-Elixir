@@ -13,14 +13,15 @@
 - PostgreSQL
 - Redis
 - Kafka
+- RabbitMQ
 
 The API handles the following resources:
 
-- Orders
-- Customers
-- Products
-- Inventory
-- Shipping
+- Orders v1
+- Customers - not implemented yet
+- Products - not implemented yet
+- Inventory - not implemented yet
+- Shipping - not implemented yet
 
 Every resource state change is an event that is published to Kafka.
 
